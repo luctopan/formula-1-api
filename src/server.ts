@@ -51,7 +51,6 @@ server.get("/drivers", async (request, response) => {
 
 interface DriverParams {
     id: string;
-
 }
 
 server.get<{ Params: DriverParams }>("/drivers/:id", async (request, response) => {
